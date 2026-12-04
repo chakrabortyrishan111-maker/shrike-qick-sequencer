@@ -1,4 +1,5 @@
 # Deterministic Quantum Pulse Sequencer & Conditional Active Reset on a Sub-$5 FPGA
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24845357.svg)](https://doi.org/10.5281/zenodo.24845357)
 A minimal, hardware-verified **16-bit quantum control pulse sequencer** with **sub-microsecond conditional active reset** implemented on the **Vicharak Shrike-lite** (RP2040 + Renesas SLG47910V ForgeFPGA).
 
