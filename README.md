@@ -1,5 +1,5 @@
 # Deterministic Quantum Pulse Sequencer & Conditional Active Reset on a Sub-$5 FPGA
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24845357.svg)](https://doi.org/10.5281/zenodo.24845357)
 A minimal, hardware-verified **16-bit quantum control pulse sequencer** with **sub-microsecond conditional active reset** implemented on the **Vicharak Shrike-lite** (RP2040 + Renesas SLG47910V ForgeFPGA).
 
 Inspired by open-source superconducting qubit controllers such as **QICK (Quantum Instrumentation Control Kit)**, this prototype demonstrates deterministic nanosecond-scale pulse sequencing, hardware looping (CPMG echo trains), and real-time feed-forward branching (`|0⟩` vs. `|1⟩` active reset) using only **15.54% of a 1,120-LUT FPGA**, verified with zero external test equipment via a **25 MHz RP2040 PIO+DMA internal logic analyzer**.
