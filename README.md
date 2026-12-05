@@ -71,17 +71,16 @@ Program loaded: `OP_PLAY` (320 ns) → `OP_WAIT 50` (1000 ns) → `OP_PLAY` (320
 * **Run A (`qubit_state = 0`):** Only the two Ramsey π/2 pulses fire; the active-reset branch is suppressed.
 * **Run B (`qubit_state = 1`):** The FPGA detects the excited-state flag in hardware and fires the conditional π-pulse immediately after the readout window.
 
-![Ramsey and Conditional Active Reset Waveforms](figures/fig1_ramsey_active_reset.png)
-
+![Ramsey and Conditional Active Reset Waveforms](fig1_ramsey_active_reset.png)
 ### 4.2 Hardware Looping: 5-Pulse CPMG Echo Train (`OP_LOOP`)
 Program loaded: `OP_PLAY` → `OP_WAIT 25` → `OP_LOOP (count=4, target=0)` → `HALT`. All five 320 ns Gaussian pulses execute autonomously in hardware with centered `pulse_dac_msb` peaks.
 
-![5-Pulse CPMG Echo Train](figures/fig2_cpmg_loop.png)
+![5-Pulse CPMG Echo Train](fig2_cpmg_loop.png)
 
 ### 4.3 100-Shot Timing Stability & RC Oscillator Characterization
 Across 100 consecutive active-reset trials, **100/100 shots** produced the exact 3-pulse sequence with a total min-to-max spread of **40 ns** on every measured interval—matching the 1-LSB quantization floor of the asynchronous 25 MHz RP2040 PIO capture clock.
 
-![100-Shot Timing Stability Benchmark](figures/fig3_jitter_benchmark.png)
+![100-Shot Timing Stability Benchmark](fig3_jitter_benchmark.png)
 
 * **Oscillator Frequency Offset:** Both intervals measure ~2–3% faster than ideal 50.0 MHz (`1334.8 ns` vs. `1360 ns` for 68 cycles $\Rightarrow f_{\text{osc}} \approx 50.95\text{ MHz}$). This is within the SLG47910V's ±5% internal RC oscillator tolerance and motivates adding an external quartz crystal / PLL clock reference in the v2.0 companion PCB.
 
